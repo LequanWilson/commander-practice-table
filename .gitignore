@@ -1,0 +1,13 @@
+node_modules/
+
+# Card data and art are downloaded, not committed.
+data/cards.min.jsonl
+data/cards.min.jsonl.tmp
+data/images/
+
+# macOS resource forks, which this exFAT volume creates for every file.
+._*
+.DS_Store
+
+# Local agent config.
+.claude/

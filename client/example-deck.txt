@@ -1,0 +1,96 @@
+// Example Commander deck (Moxfield text export format)
+Commander
+1 Atraxa, Praetors' Voice (CMM) 234
+
+Deck
+1 Sol Ring (LTC) 284
+1 Arcane Signet (ELD) 331
+1 Command Tower (ELD) 333
+1 Cultivate (M21) 177
+1 Kodama's Reach (CMR) 532
+1 Farseek (2X2) 203
+1 Nature's Lore (8ED) 263
+1 Three Visits (CMR) 243
+1 Sakura-Tribe Elder (CHK) 240
+1 Solemn Simulacrum (M21) 231
+1 Swords to Plowshares (STA) 1
+1 Path to Exile (MM2) 20
+1 Beast Within (NPH) 105
+1 Generous Gift (MH1) 11
+1 Chaos Warp (CMM) 240
+1 Cyclonic Rift (RTR) 48
+1 Counterspell (MH2) 267
+1 Swan Song (THS) 56
+1 Heroic Intervention (AER) 109
+1 Wrath of God (10E) 59
+1 Damnation (PLC) 85
+1 Blasphemous Act (ISD) 127
+1 Toxic Deluge (C13) 89
+1 Vandalblast (MM2) 115
+1 Rhystic Study (PCY) 45
+1 Esper Sentinel (MH2) 12
+1 Eternal Witness (5DN) 94
+1 Skullclamp (DST) 140
+1 Demonic Tutor (STA) 90
+1 Vampiric Tutor (STA) 89
+1 Lightning Greaves (MRD) 198
+1 Swiftfoot Boots (M12) 215
+1 Smothering Tithe (RNA) 22
+1 Mind Stone (WTH) 153
+1 Mana Crypt (EMA) 225
+1 Birds of Paradise (M12) 165
+1 Llanowar Elves (M19) 314
+1 Serra Angel (M19) 34
+1 Shalai, Voice of Plenty (DOM) 35
+1 Avenger of Zendikar (WWK) 100
+1 Doubling Season (RAV) 165
+1 Vorinclex, Monstrous Raider (KHM) 199
+1 Sphere of Safety (RTR) 23
+1 Propaganda (TMP) 79
+1 Ghostly Prison (CHK) 10
+1 Darksteel Mutation (CMR) 48
+1 Song of the Dryads (C14) 42
+1 Imprisoned in the Moon (EMN) 56
+1 Utter End (KTK) 193
+1 Anguished Unmaking (SOI) 242
+1 Vindicate (APC) 110
+1 Assassin's Trophy (GRN) 152
+1 Krosan Grip (TSP) 194
+1 Nature's Claim (WWK) 84
+1 Return to Dust (TSP) 32
+1 Austere Command (LRW) 5
+1 Merciless Eviction (RTR) 162
+1 Living Death (TMP) 136
+1 Rise of the Dark Realms (M14) 112
+1 Overwhelming Stampede (M11) 194
+1 Triumph of the Hordes (NPH) 112
+1 Craterhoof Behemoth (AVR) 170
+1 Tendershoot Dryad (RIX) 147
+1 Scute Swarm (ZNR) 197
+1 Fertilid (RNA) 128
+1 Forgotten Ancient (SCG) 118
+1 Hardened Scales (ORI) 180
+1 Branching Evolution (MH2) 158
+1 Inexorable Tide (SOM) 35
+1 Contagion Engine (SOM) 146
+1 Thrummingbird (SOM) 51
+1 Flux Channeler (WAR) 46
+1 Evolution Sage (WAR) 159
+1 Breeding Pool (RNA) 246
+1 Godless Shrine (RNA) 248
+1 Hallowed Fountain (RNA) 251
+1 Overgrown Tomb (GRN) 253
+1 Temple Garden (GRN) 258
+1 Watery Grave (GRN) 259
+1 Marsh Flats (ZEN) 219
+1 Misty Rainforest (ZEN) 220
+1 Verdant Catacombs (ZEN) 223
+1 Windswept Heath (KTK) 248
+1 Exotic Orchard (CON) 139
+1 Reflecting Pool (SHM) 278
+1 City of Brass (ARN) 83
+1 Mana Confluence (JOU) 163
+5 Forest (UNF) 235
+4 Plains (UNF) 231
+4 Island (UNF) 232
+4 Swamp (UNF) 233

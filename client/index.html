@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Commander Practice Table</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b1733'/%3E%3Cpath d='M16 5l9 5v12l-9 5-9-5V10z' fill='none' stroke='%23d9b35c' stroke-width='2'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <!-- ============================ LOBBY ============================ -->
+    <section id="lobby" class="lobby">
+      <header class="lobby__head">
+        <h1 class="lobby__title">Commander Practice Table</h1>
+        <p class="lobby__sub">
+          Up to four players, one device each. Paste a Moxfield export, take a seat, and play.
+        </p>
+        <div id="lobby-status" class="lobby__status">connecting…</div>
+      </header>
+
+      <div class="lobby__body">
+        <div class="panel">
+          <h2 class="panel__title">Seats</h2>
+          <div id="seat-list" class="seats"></div>
+
+          <div class="field">
+            <label for="player-name">Your name</label>
+            <input id="player-name" type="text" maxlength="24" placeholder="Your name" autocomplete="off" />
+          </div>
+
+          <label class="toggle">
+            <input id="full-control" type="checkbox" />
+            <span>
+              Full control
+              <small>Get priority in every step instead of only when you can respond.</small>
+            </span>
+          </label>
+
+          <div class="lobby__actions">
+            <button id="start-game" class="btn btn--primary" disabled>Start game</button>
+            <button id="reset-table" class="btn btn--ghost">Reset table</button>
+          </div>
+          <p id="start-hint" class="hint"></p>
+        </div>
+
+        <div class="panel">
+          <h2 class="panel__title">Your deck</h2>
+          <p id="deck-gate" class="deck-gate hidden">
+            Take a seat first — a deck belongs to a seat.
+          </p>
+          <p class="panel__note">
+            In Moxfield open your deck → <strong>More</strong> → <strong>Export</strong> → copy the text, then
+            paste it here. Archidekt, MTGO and plain lists work too.
+          </p>
+          <textarea
+            id="deck-input"
+            class="deck-input"
+            spellcheck="false"
+            placeholder="1 Atraxa, Praetors' Voice (CMM) 234 *CMDR*&#10;1 Sol Ring (LTC) 284&#10;1 Arcane Signet (ELD) 331&#10;…"
+          ></textarea>
+          <div class="lobby__actions">
+            <button id="load-deck" class="btn btn--primary">Load deck</button>
+            <button id="load-example" class="btn btn--ghost">Use example deck</button>
+          </div>
+          <div id="deck-report" class="deck-report"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= TABLE ============================= -->
+    <main id="table" class="table hidden">
+      <!-- Opponent boards stack here, nearest-in-turn-order first. -->
+      <div id="opponents" class="opponents"></div>
+
+      <!-- Center column: phase bar, the stack, and combat arrows. -->
+      <div class="center">
+        <div id="phase-bar" class="phase-bar"></div>
+        <div id="stack" class="stack" aria-live="polite"></div>
+      </div>
+
+      <!-- Your board and hand. -->
+      <div id="me" class="me"></div>
+
+      <!-- Overlays -->
+      <svg id="arrows" class="arrows" aria-hidden="true"></svg>
+      <div id="floaters" class="floaters" aria-hidden="true"></div>
+      <div id="flight" class="flight" aria-hidden="true"></div>
+
+      <!-- Hover preview of the focused card. -->
+      <aside id="preview" class="preview hidden">
+        <img id="preview-img" class="preview__img" alt="" />
+        <div id="preview-text" class="preview__text"></div>
+      </aside>
+
+      <!-- The prompt panel: every decision the engine asks for. -->
+      <section id="prompt" class="prompt hidden" role="dialog" aria-live="assertive">
+        <header class="prompt__head">
+          <span id="prompt-title" class="prompt__title"></span>
+          <span id="prompt-waiting" class="prompt__waiting"></span>
+        </header>
+        <div id="prompt-body" class="prompt__body"></div>
+        <footer id="prompt-actions" class="prompt__actions"></footer>
+      </section>
+
+      <!-- Game log and chat. -->
+      <aside id="side" class="side">
+        <div class="side__tabs">
+          <button class="side__tab is-active" data-tab="log">Log</button>
+          <button class="side__tab" data-tab="chat">Chat</button>
+          <button id="side-collapse" class="side__collapse" title="Hide panel">›</button>
+        </div>
+        <div id="log-pane" class="side__pane"></div>
+        <div id="chat-pane" class="side__pane hidden">
+          <div id="chat-list" class="chat__list"></div>
+          <form id="chat-form" class="chat__form">
+            <input id="chat-input" type="text" maxlength="300" placeholder="Say something…" autocomplete="off" />
+            <button class="btn btn--small" type="submit">Send</button>
+          </form>
+        </div>
+      </aside>
+
+      <!-- Zone viewer (graveyard, exile, command zone, search). -->
+      <section id="zone-viewer" class="zone-viewer hidden" role="dialog">
+        <header class="zone-viewer__head">
+          <h3 id="zone-viewer-title"></h3>
+          <button id="zone-viewer-close" class="btn btn--small btn--ghost">Close</button>
+        </header>
+        <div id="zone-viewer-body" class="zone-viewer__body"></div>
+      </section>
+
+      <div id="toast" class="toast hidden"></div>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
